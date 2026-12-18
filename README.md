@@ -1,2 +1,2 @@
-# WSExecutorCommon
-Common Definition of WSExecutor
+# WSExecutorCore
+Core component for WSDynamicExecutor、WSSwiftRegisterExecutor and WSSwiftRegisterExecutorMacro.
